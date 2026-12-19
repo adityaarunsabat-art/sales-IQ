@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% block content %}
+<h3>Dashboard</h3><p class="text-muted">Overview of your sales performance and forecast.</p>
+<div class="row g-3 mb-3">
+{% for id,label in [('k-revenue','Total Revenue'),('k-orders','Total Orders'),('k-aov','Avg Order Value'),('k-best','Best-Selling Product'),('k-growth','Sales Growth (MoM)')] %}
+<div class="col-6 col-lg"><div class="cardx kpi"><small>{{ label }}</small><h4 id="{{ id }}">…</h4></div></div>{% endfor %}</div>
+<div class="row g-3">
+<div class="col-lg-6"><div class="cardx p-3"><h6>Monthly Revenue</h6><div id="c-trend"></div></div></div>
+<div class="col-lg-6"><div class="cardx p-3"><h6>Actual vs Predicted (next 30 days)</h6><div id="c-avp"></div><small id="avp-model" class="text-muted"></small></div></div>
+<div class="col-12"><div class="cardx p-3"><h6>Product Performance</h6><canvas id="c-prod" height="90"></canvas></div></div></div>
+{% endblock %}

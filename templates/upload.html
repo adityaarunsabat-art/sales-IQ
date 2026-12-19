@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% block content %}
+<h3>Upload Sales Data</h3>
+<p class="text-muted">Required columns: Order Date, Order ID, Product, Category, Quantity, Unit Price, Revenue, Region. The built-in sample is <b>synthetic</b>.</p>
+<div class="cardx p-3 mb-3"><form method="post" enctype="multipart/form-data" class="d-flex flex-wrap gap-2">
+<input type="file" name="file" accept=".csv" class="form-control" style="max-width:360px" required>
+<button class="btn btn-navy">Upload &amp; Validate</button>
+<a class="btn btn-outline-secondary" href="{{ url_for('dl_sample') }}">Download sample CSV</a></form>
+<form method="post" action="{{ url_for('reset') }}" class="mt-2"><button class="btn btn-link p-0">Restore sample data</button></form></div>
+<div class="cardx p-3"><h6>Current dataset ({{ '{:,}'.format(total) }} rows, first 15 shown)</h6><div class="table-responsive">{{ table|safe }}</div></div>
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% block content %}
+<h3>Business Intelligence</h3>
+<div class="cardx p-3 mb-3"><h6>Key insights</h6><ul id="sum" class="mb-0"></ul></div>
+<div class="row g-3">
+<div class="col-lg-6"><div class="cardx p-3"><h6>Monthly Sales</h6><div id="i-month"></div></div></div>
+<div class="col-lg-6"><div class="cardx p-3"><h6>Sales Growth (% MoM)</h6><div id="i-growth"></div></div></div>
+<div class="col-lg-4"><div class="cardx p-3"><h6>Yearly Revenue</h6><canvas id="i-year"></canvas></div></div>
+<div class="col-lg-4"><div class="cardx p-3"><h6>Category Revenue</h6><canvas id="i-cat"></canvas></div></div>
+<div class="col-lg-4"><div class="cardx p-3"><h6>Top Products</h6><ol id="top"></ol></div></div>
+<div class="col-lg-6"><div class="cardx p-3"><h6>Product-wise Revenue</h6><div id="i-prod"></div></div></div>
+<div class="col-lg-6"><div class="cardx p-3"><h6>Order Value Distribution</h6><div id="i-dist"></div></div></div></div>
+{% endblock %}

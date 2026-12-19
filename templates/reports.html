@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block content %}
+<h3>Reports</h3>
+<div class="cardx p-3 mb-3"><h6>Business insights summary</h6><ul>{% for p in points %}<li>{{ p }}</li>{% endfor %}</ul></div>
+<div class="cardx p-3 d-flex flex-wrap gap-2"><a class="btn btn-navy" href="{{ url_for('dl_report') }}">Download sales report (CSV)</a>
+{% for d in (7,30,90) %}<a class="btn btn-outline-secondary" href="{{ url_for('dl_predictions', days=d) }}">Predictions {{ d }}d (CSV)</a>{% endfor %}</div>
+{% endblock %}
