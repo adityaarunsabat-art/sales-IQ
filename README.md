@@ -27,3 +27,10 @@ Login, Dashboard, Forecast (with model table), Insights, Upload with a validatio
 
 ## Ideas to extend
 Per-product forecasts, holiday features, user accounts in SQLite, deployment on Render/PythonAnywhere.
+## Screenshots
+
+![Login](docs/login.png)
+![Dashboard](docs/dashboard.png)
+![Upload](docs/upload.png)
+![Forecast](docs/forecast.png)
+![Insights](docs/insights.png)
